@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.sqlite3
+intellectual_warfare_history_public.json
+.env
